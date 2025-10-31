@@ -1,0 +1,119 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://appbrewery.github.io/flex-layout/
+Subject: Flex Layout
+Date: Fri, 7 Jun 2024 10:46:34 -0500
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--bsmE08SjliECvifqN1riyZTm5fMQjMMTs3N2YTqC8V----"
+
+
+------MultipartBoundary--bsmE08SjliECvifqN1riyZTm5fMQjMMTs3N2YTqC8V----
+Content-Type: text/html
+Content-ID: <frame-12F147EE9432BBBB31535174BB04FA5E@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://appbrewery.github.io/flex-layout/
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-c57d05c3-265f-4d68-9169-7baa8bf7897e@mhtml.blink" />
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>Flex Layout</title>
+  <!-- HINT:
+  https://developer.mozilla.org/en-US/docs/Web/CSS/Universal_selectors
+  https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Select=
+ors/Combinators=20
+  -->
+ =20
+</head>
+
+<body>
+  <div class=3D"container" style=3D"place-content: flex-start center; flex-=
+wrap: wrap; align-items: flex-start;">
+    <div class=3D"red">Red</div>
+    <div class=3D"orange">Orange</div>
+    <div class=3D"yellow">Yellow</div>
+    <div class=3D"green">Green</div>
+    <div class=3D"blue">Blue</div>
+    <div class=3D"indigo">Indigo</div>
+    <div class=3D"purple">Purple</div>
+  </div>
+
+  <div style=3D"display: flex; gap: 2em; justify-content: space-between;">
+    <div>
+      <label for=3D"justify-content">Justify Content:</label>
+      <select id=3D"justify-content">
+        <option value=3D"flex-start">Flex Start</option>
+        <option value=3D"flex-end">Flex End</option>
+        <option value=3D"center">Center</option>
+        <option value=3D"space-between">Space Between</option>
+        <option value=3D"space-around">Space Around</option>
+        <option value=3D"space-evenly">Space Evenly</option>
+      </select>
+    </div>
+    <div>
+      <label for=3D"flex-wrap">Flex Wrap:</label>
+      <select id=3D"flex-wrap">
+        <option value=3D"nowrap">No Wrap</option>
+        <option value=3D"wrap">Wrap</option>
+        <option value=3D"wrap-reverse">Wrap Reverse</option>
+      </select>
+    </div>
+    <div>
+      <label for=3D"align-items">Align Items:</label>
+      <select id=3D"align-items">
+        <option value=3D"flex-start">Flex Start</option>
+        <option value=3D"flex-end">Flex End</option>
+        <option value=3D"center">Center</option>
+        <option value=3D"baseline">Baseline</option>
+        <option value=3D"stretch">Stretch</option>
+      </select>
+    </div>
+    <div>
+      <label for=3D"align-content">Align Content:</label>
+      <select id=3D"align-content">
+        <option value=3D"flex-start">Flex Start</option>
+        <option value=3D"flex-end">Flex End</option>
+        <option value=3D"center">Center</option>
+        <option value=3D"space-between">Space Between</option>
+        <option value=3D"space-around">Space Around</option>
+        <option value=3D"space-evenly">Space Evenly</option>
+        <option value=3D"stretch">Stretch</option>
+      </select>
+    </div>
+  </div>
+
+
+
+
+</body></html>
+------MultipartBoundary--bsmE08SjliECvifqN1riyZTm5fMQjMMTs3N2YTqC8V----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-c57d05c3-265f-4d68-9169-7baa8bf7897e@mhtml.blink
+
+@charset "utf-8";
+
+body { font-size: 2rem; }
+
+.container { color: white; border: 5px solid gold; display: flex; flex-wrap=
+: wrap; height: 80vh; }
+
+.container > * { width: 200px; }
+
+.red { background-color: rgb(235, 77, 75); }
+
+.orange { background-color: rgb(240, 147, 43); }
+
+.yellow { background-color: rgb(246, 229, 141); }
+
+.green { background-color: rgb(106, 176, 76); }
+
+.blue { background-color: rgb(72, 52, 212); }
+
+.indigo { background-color: rgb(48, 51, 107); }
+
+.purple { background-color: rgb(190, 46, 221); }
+------MultipartBoundary--bsmE08SjliECvifqN1riyZTm5fMQjMMTs3N2YTqC8V------

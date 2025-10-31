@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/main.css" />
+    <title>I'm Bored</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Let's find something for you to do ✌️</h1>
+
+      <form action="/" id="form" class="form" method="POST">
+        <select name="type" class="form-select">
+          <option value="" data-display="Select">Random type</option>
+          <option value="education">Education</option>
+          <option value="charity">Charity</option>
+          <option value="recreational">Recreational</option>
+          <option value="relaxation">Relaxation</option>
+          <option value="busywork">Busywork</option>
+          <option value="social">Social</option>
+          <option value="diy">DIY</option>
+          <option value="music">Music</option>
+        </select>
+        <select name="participants" class="form-select">
+          <option value="">Any number of people</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+        </select>
+        <button type="submit" class="form-submit">Go</button>
+      </form>
+      <section id="cards" class="cards">
+        <%if(locals.data){%>
+        <article class="card-item">
+          <h2 class="card-activity">
+            <!-- Show Activity -->
+            <%=data.activity %>
+          </h2>
+          <div class="card-info">
+            <span class="card-type">
+              <!-- Show Activity type -->
+              <%=data.type %>
+            </span>
+            <span class="card-participants">
+              <!-- participants: Show participant number -->
+              participants: <%=data.participants %>
+              <span class="card-number"></span>
+            </span>
+          </div>
+        </article>
+
+        <%}else{%>
+        <div id="tag-error" class="tag-error">
+          <!-- Show any errors that were sent from the backend -->
+          <%=error%>
+        </div>
+        <%}%>
+      </section>
+    </div>
+
+    <blockquote
+      class="tiktok-embed"
+      cite="https://www.tiktok.com/@zotidev/video/7384237732534570246"
+      data-video-id="7384237732534570246"
+      style="max-width: 605px; min-width: 325px"
+    >
+      <section>
+        <a
+          target="_blank"
+          title="@zotidev"
+          href="https://www.tiktok.com/@zotidev?refer=embed"
+          >@zotidev</a
+        >
+        Deseenme suerte 🤞🤞<a
+          title="programacion"
+          target="_blank"
+          href="https://www.tiktok.com/tag/programacion?refer=embed"
+          >#programacion</a
+        >
+        <a
+          title="fullstack"
+          target="_blank"
+          href="https://www.tiktok.com/tag/fullstack?refer=embed"
+          >#fullstack</a
+        >
+        <a
+          title="javascript"
+          target="_blank"
+          href="https://www.tiktok.com/tag/javascript?refer=embed"
+          >#javascript</a
+        >
+        <a
+          title="tetris"
+          target="_blank"
+          href="https://www.tiktok.com/tag/tetris?refer=embed"
+          >#tetris</a
+        >
+        <a
+          title="entrevista"
+          target="_blank"
+          href="https://www.tiktok.com/tag/entrevista?refer=embed"
+          >#entrevista</a
+        >
+        <a
+          target="_blank"
+          title="♬ REAL GANGSTA LOVE - Trueno"
+          href="https://www.tiktok.com/music/REAL-GANGSTA-LOVE-7369249995553310721?refer=embed"
+          >♬ REAL GANGSTA LOVE - Trueno</a
+        >
+      </section>
+    </blockquote>
+    <script async src="https://www.tiktok.com/embed.js"></script>
+  </body>
+</html>

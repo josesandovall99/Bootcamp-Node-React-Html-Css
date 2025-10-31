@@ -1,0 +1,50 @@
+# =========================================
+# GITIGNORE para Bootcamp de Desarrollo Web (Angela Yu)
+# =========================================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+dist/
+build/
+.DS_Store
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# SO / Sistema
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
+
+# Mac / Linux
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python notebooks (si llegas a usarlos)
+.ipynb_checkpoints/
+
+# React / Angular / JS
+.cache/
+coverage/
+.next/
+out/
+*.tsbuildinfo
+
+# Otros
+*.zip
+*.rar
+*.7z
+*.bak
+
+# OneDrive / Windows
+OneDrive/
+~$*
